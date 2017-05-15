@@ -6,7 +6,7 @@
  1. Overview
  2. Beacon Frames 
  
- 	[iBeacon](https://github.com/NamjinCho)<br>
+ 	[iBeacon](https://github.com/Gachon-SLB/bleBeaconScanner-1/wiki#ibeacon-frame)<br>
   	[Eddystone - UID](https://github.com/NamjinCho)<br>
   	[Eddystone - URL](https://github.com/NamjinCho)
 
