@@ -7,8 +7,8 @@
  2. Beacon Frames 
  
  	[iBeacon](https://github.com/Gachon-SLB/bleBeaconScanner-1/wiki#ibeacon-frame)<br>
-  	[Eddystone - UID](https://github.com/NamjinCho)<br>
-  	[Eddystone - URL](https://github.com/NamjinCho)
+  	[Eddystone - UID](https://github.com/Gachon-SLB/bleBeaconScanner-1/wiki#eddystone-frame)<br>
+  	[Eddystone - URL](https://github.com/Gachon-SLB/bleBeaconScanner-1/wiki#eddystone-frame)
 
  3. [How to use](https://github.com/NamjinCho)
  	
