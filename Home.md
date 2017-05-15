@@ -10,7 +10,7 @@
   	[Eddystone - UID](https://github.com/Gachon-SLB/bleBeaconScanner-1/wiki#eddystone-frame)<br>
   	[Eddystone - URL](https://github.com/Gachon-SLB/bleBeaconScanner-1/wiki#eddystone-frame)
 
- 3. [How to use](https://github.com/NamjinCho)
+ 3. [How to use](https://github.com/Gachon-SLB/bleBeaconScanner-1/wiki#how-to-use)
  	
  4. Copyright
  
