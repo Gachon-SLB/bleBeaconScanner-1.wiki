@@ -37,14 +37,20 @@
 
 >### OnLeScan
 >You can use 'onLeScan' to detect any beacon from the scanned data.
+> this method implemented BluetoothAdapter.LeScanCallback
 >```
 >    @Override
 >      public void onLeScan(final BluetoothDevice newDeivce, final int newRssi,final byte[] newScanRecord) {
 > 	ScannedDevice device = ScannedDevice(newDevice, rssi, scanRecord, now);
-> 	if(device.getBeacon().getBeaconType == 0 || 1 || 2)
 > 		// 0 is  Ibeacon
 > 		// 1 is Eddystone - UID
-> 		// 2 is Eddystone - URL
+> 		// 2 is Eddystone - URL 	
+>        if(device.getBeacon().getBeaconType == 0) // you can get UUID of iBeacon
+>            Log.d("UUID",device.getBeacon().getProximityUuid());
+>        else if(device.getBeacon().getBeaconType == 1)// you can get namespace and instance of Eddystone
+>            Log.d("nameSpace and instance",device.getBeacon().getNamespace() + "/" +device.getBeacon().getInstance());
+>        else // you can get url of EddyStone
+>            Log.d("URL ",device.getBeacon().getUrl());
 >    }
 >```
 >### Information of Beacon Class
